@@ -1,25 +1,25 @@
 {
   "validation": {
     "aire_precision_rappel": {
-      "Régression logistique": 0.754,
+      "Régression logistique": 0.862,
       "Gradient boosting": 0.856,
       "Forêt aléatoire": 0.849
     },
-    "modele": "Gradient boosting",
-    "seuil": 0.148
+    "modele": "Régression logistique",
+    "seuil": 0.999971
   },
   "flux": {
     "transactions": 122282,
     "rejets": 0,
     "fraudes": 136,
-    "fraudes_detectees": 103,
-    "alertes": 175,
-    "fausses_alertes": 72,
-    "precision": 0.589,
-    "rappel": 0.757,
+    "fraudes_detectees": 95,
+    "alertes": 125,
+    "fausses_alertes": 30,
+    "precision": 0.76,
+    "rappel": 0.699,
     "montant_fraude": 20254.19,
-    "montant_detecte": 12842.72,
-    "delai_median_s": 2.09,
-    "delai_p95_s": 11.95
+    "montant_detecte": 12156.96,
+    "delai_median_s": 2.35,
+    "delai_p95_s": 17.16
   }
 }
