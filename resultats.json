@@ -1,0 +1,25 @@
+{
+  "validation": {
+    "aire_precision_rappel": {
+      "Régression logistique": 0.754,
+      "Gradient boosting": 0.856,
+      "Forêt aléatoire": 0.849
+    },
+    "modele": "Gradient boosting",
+    "seuil": 0.148
+  },
+  "flux": {
+    "transactions": 122282,
+    "rejets": 0,
+    "fraudes": 136,
+    "fraudes_detectees": 103,
+    "alertes": 175,
+    "fausses_alertes": 72,
+    "precision": 0.589,
+    "rappel": 0.757,
+    "montant_fraude": 20254.19,
+    "montant_detecte": 12842.72,
+    "delai_median_s": 2.09,
+    "delai_p95_s": 11.95
+  }
+}
